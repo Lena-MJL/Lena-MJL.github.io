@@ -1,119 +1,119 @@
 {
-  "fetchedAt": "2026-12-10T17:39:54.158Z",
+  "fetchedAt": "2026-12-11T18:58:43.136Z",
   "prices": {
     "925 silver": {
       "name": "925 silver",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/Sterling-Silver-Grain,-100--------Recycled-Silver-prcode-ASA-000",
       "price": "£1.51",
-      "fetchedAt": "2026-12-10T17:39:13.430Z"
+      "fetchedAt": "2026-12-11T18:58:01.172Z"
     },
     "fine silver": {
       "name": "fine silver",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/Fine-Silver-Grain,-100-Recycled---Silver-prcode-ASF-000",
       "price": "£1.62",
-      "fetchedAt": "2026-12-10T17:39:16.677Z"
+      "fetchedAt": "2026-12-11T18:58:03.804Z"
     },
     "9K gold": {
       "name": "9K gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/9ct-Casting-Yellow-Grain,-100-----Recycled-Gold-prcode-AAB-000",
       "price": "£47.60",
-      "fetchedAt": "2026-12-10T17:39:19.324Z"
+      "fetchedAt": "2026-12-11T18:58:07.602Z"
     },
     "14K gold": {
       "name": "14K gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/14ct-Ay-Yellow-Grain,-100-Recycled-Gold-prcode-AGE-000",
       "price": "£75.73",
-      "fetchedAt": "2026-12-10T17:39:22.342Z"
+      "fetchedAt": "2026-12-11T18:58:10.238Z"
     },
     "18K gold": {
       "name": "18K gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/18ct-Hcb-Yellow-Grain,-100--------Recycled-Gold-prcode-ALO-000",
       "price": "£96.46",
-      "fetchedAt": "2026-12-10T17:39:24.885Z"
+      "fetchedAt": "2026-12-11T18:58:13.118Z"
     },
     "22K gold": {
       "name": "22K gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/22ct-Yellow-Ds-Grain,-100-Recycled-Gold-prcode-AQA-000",
       "price": "£117.16",
-      "fetchedAt": "2026-12-10T17:39:27.354Z"
+      "fetchedAt": "2026-12-11T18:58:16.368Z"
     },
     "24K gold": {
       "name": "24K gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/Fine-Gold-Grain-Minimum-99.96-Au,-100-Recycled-Gold-prcode-ARZ-000",
       "price": "£125.46",
-      "fetchedAt": "2026-12-10T17:39:29.363Z"
+      "fetchedAt": "2026-12-11T18:58:18.353Z"
     },
     "palladium": {
       "name": "palladium",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/Palladium-Casting-Pieces-prcode-APAL-000",
-      "price": "£33.82",
-      "fetchedAt": "2026-12-10T17:39:32.288Z"
+      "price": "£33.12",
+      "fetchedAt": "2026-12-11T18:58:21.716Z"
     },
     "platinum": {
       "name": "platinum",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/Platinum-Hc-Casting-Pieces-prcode-BXB-000",
-      "price": "£52.87",
-      "fetchedAt": "2026-12-10T17:39:34.221Z"
+      "price": "£52.62",
+      "fetchedAt": "2026-12-11T18:58:23.690Z"
     },
     "940 argentium silver": {
       "name": "940 argentium silver",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/Argentium-940-Silver-Casting-Pieces-prcode-BS40-000",
       "price": "£1.90",
-      "fetchedAt": "2026-12-10T17:39:36.103Z"
+      "fetchedAt": "2026-12-11T18:58:25.657Z"
     },
     "9K white gold": {
       "name": "9K white gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/9ct-White-Gold-Casting-Grain,-100-Recycled-Gold-prcode-AAG-000",
       "price": "£49.02",
-      "fetchedAt": "2026-12-10T17:39:37.897Z"
+      "fetchedAt": "2026-12-11T18:58:27.648Z"
     },
     "9K red gold": {
       "name": "9K red gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/9ct-Red-Gold-Casting-Grain,-100-Recycled-Gold-prcode-AAQ-000",
       "price": "£48.24",
-      "fetchedAt": "2026-12-10T17:39:40.154Z"
+      "fetchedAt": "2026-12-11T18:58:29.543Z"
     },
     "10K gold": {
       "name": "10K gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/10ct-Yellow-Gold-Casting-Grain,-100-Recycled-Gold-prcode-AFA-000",
       "price": "£53.65",
-      "fetchedAt": "2026-12-10T17:39:42.253Z"
+      "fetchedAt": "2026-12-11T18:58:31.540Z"
     },
     "10K white gold": {
       "name": "10K white gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/10ct-White-Gold-Casting-Grain,-100-Recycled-Gold-prcode-ABE-000",
       "price": "£54.46",
-      "fetchedAt": "2026-12-10T17:39:44.045Z"
+      "fetchedAt": "2026-12-11T18:58:33.449Z"
     },
     "10K red gold": {
       "name": "10K red gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/10ct-Ar-Red-Grain,-100-Recycled-Gold-prcode-ABF-000",
       "price": "£53.47",
-      "fetchedAt": "2026-12-10T17:39:45.934Z"
+      "fetchedAt": "2026-12-11T18:58:35.410Z"
     },
     "14K white gold": {
       "name": "14K white gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/14ct-White-Gold-and-Palladium-Casting-Grain,-100-Recycled-Gold-prcode-AGR-000",
-      "price": "£77.60",
-      "fetchedAt": "2026-12-10T17:39:48.043Z"
+      "price": "£77.58",
+      "fetchedAt": "2026-12-11T18:58:37.300Z"
     },
     "14K red gold": {
       "name": "14K red gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/14ct-Red-Gold-Casting-Grain-prcode-AGM-000",
       "price": "£75.66",
-      "fetchedAt": "2026-12-10T17:39:49.956Z"
+      "fetchedAt": "2026-12-11T18:58:39.217Z"
     },
     "18K white gold": {
       "name": "18K white gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/18ct-White-Gold-Casting-Grain-100-Recycled-Gold-prcode-ALQ-000",
       "price": "£96.62",
-      "fetchedAt": "2026-12-10T17:39:52.033Z"
+      "fetchedAt": "2026-12-11T18:58:41.113Z"
     },
     "18K red gold": {
       "name": "18K red gold",
       "url": "https://www.cooksongold.com/Grain-and-Casting-Pieces/18ct-Red-Grain,-100-Recycled-Gold-prcode-ALI-000",
       "price": "£96.50",
-      "fetchedAt": "2026-12-10T17:39:54.158Z"
+      "fetchedAt": "2026-12-11T18:58:43.136Z"
     }
   }
 }
